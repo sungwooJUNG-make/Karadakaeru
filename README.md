@@ -5,7 +5,7 @@
 **AI HACK 2026**（2026年12月11〜13日・東京）に提出した作品です。1分ピッチと展示に参加しました。
 企画・3Dデモ開発・発表資料・動画・ブース印刷物まで、**JUNG SUNGWOO が1人で2日間**で制作しました。
 
-▶ **デモ（ブラウザで動きます）: https://sungwoojung-make.github.io/karadakaeru/**
+▶ **デモ（ブラウザで動きます）: https://sungwoojung-make.github.io/Karadakaeru/**
 
 ![だれの体で歩くかを選ぶ](images/hero_select2.jpg)
 
